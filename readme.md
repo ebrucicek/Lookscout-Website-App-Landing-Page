@@ -1,0 +1,1 @@
+# Lookscout Website App Landing Page Projesi Bu Repo'da!
